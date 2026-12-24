@@ -1,0 +1,43 @@
+<!Doctype html>
+<html>
+    <head>
+        <title> My Html Code</title>
+    </head>
+    <body> 
+        <h1> My Dream Teams</h1>
+        <h2> Types</h2>
+        <p>There are different types of  of Teams in Soccer</p>
+        <h2> My topp Favorate teams</h2>
+        <ul>
+            <li> Arsenal</li>
+            <li> Chelsea</li>
+            <li> Man U</li>
+        </ul>
+        <h2> Sports</h2>
+       <table border="5">
+        <tr>
+            <th>Sport</th>
+            <th>Playes</th>
+            <th>Country</th>
+        </tr>
+        <tr>
+            <td>Soccer</td>
+            <td>11</td>
+            <td>England</td>
+        </tr>
+        <tr>
+            <td>Basketball</td>
+            <td>5</td>
+            <td>Us</td>
+        </tr>
+        <tr>
+            <td>Football</td>
+            <td>11</td>
+            <td>Usa</td>
+        </tr>
+       </table>
+       <h2> Link</h2>
+       <p>
+        <a href="https://www.arsenal.com/"> Visit the Asrsenal Page</p>
+    </body>
+</html>
