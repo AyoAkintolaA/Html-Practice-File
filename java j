@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>JavaScript Buttons</title>
+</head>
+<body>
+  <button onclick="sayHello()">Click Me</button>
+
+  <script>
+    function sayHello() {
+      alert("You clicked the button!");
+    }
+  </script>
+</body>
+</html>
