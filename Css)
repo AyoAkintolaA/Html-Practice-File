@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>CSS Max-width</title>
+  <style>
+    div {
+      max-width: 300px;
+      background-color: lightblue;
+    }
+  </style>
+</head>
+<body>
+  <div>This box has a maximum width of 300 pixels.</div>
+</body>
+</html>
