@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>JavaScript Addition</title>
+</head>
+<body>
+  <script>
+    let x = 10;
+    let y = 5;
+    document.write(x + y);
+  </script>
+</body>
+</html>
