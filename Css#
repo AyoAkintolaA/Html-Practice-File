@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>CSS Fonts</title>
+  <style>
+    p {
+      font-family: Arial;
+      font-size: 25px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <p>This is a font example.</p>
+</body>
+</html>
