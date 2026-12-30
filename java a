@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>JavaScript Numbers</title>
+</head>
+<body>
+  <script>
+    let age = 16;
+    document.write(age);
+  </script>
+</body>
+</html>
