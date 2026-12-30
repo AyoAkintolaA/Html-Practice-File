@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>CSS Text Transform</title>
+  <style>
+    p {
+      text-transform: uppercase;
+    }
+  </style>
+</head>
+<body>
+  <p>this text becomes uppercase.</p>
+</body>
+</html>
