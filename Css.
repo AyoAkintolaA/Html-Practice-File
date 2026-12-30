@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>CSS Padding</title>
+  <style>
+    p {
+      padding: 30px;
+      background-color: lightblue;
+    }
+  </style>
+</head>
+<body>
+  <p>This paragraph has padding.</p>
+</body>
+</html>
