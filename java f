@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>JavaScript Strings</title>
+</head>
+<body>
+  <script>
+    let team = "Real Madrid";
+    document.write(team);
+  </script>
+</body>
+</html>
