@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>CSS Opacity</title>
+  <style>
+    div {
+      background-color: blue;
+      opacity: 0.5;
+      padding: 30px;
+    }
+  </style>
+</head>
+<body>
+  <div>This box is 50% opaque.</div>
+</body>
+</html>
