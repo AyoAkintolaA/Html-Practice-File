@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>JavaScript Subtraction</title>
+</head>
+<body>
+  <script>
+    let x = 20;
+    let y = 8;
+    document.write(x - y);
+  </script>
+</body>
+</html>
