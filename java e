@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>JavaScript Division</title>
+</head>
+<body>
+  <script>
+    let x = 20;
+    let y = 4;
+    document.write(x / y);
+  </script>
+</body>
+</html>
