@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>CSS Borders</title>
+  <style>
+    p {
+      border: 3px solid blue;
+    }
+  </style>
+</head>
+<body>
+  <p>This has a blue border.</p>
+</body>
+</html>
