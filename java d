@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>JavaScript Multiplication</title>
+</head>
+<body>
+  <script>
+    let x = 6;
+    let y = 4;
+    document.write(x * y);
+  </script>
+</body>
+</html>
