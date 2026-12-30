@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>CSS Background Color</title>
+  <style>
+    body {
+      background-color: lightblue;
+    }
+  </style>
+</head>
+<body>
+  <h1>Hello World!</h1>
+  <p>This page has a blue background.</p>
+</body>
+</html>
