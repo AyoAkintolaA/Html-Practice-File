@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>JavaScript If</title>
+</head>
+<body>
+  <script>
+    let age = 16;
+
+    if (age >= 16) {
+      document.write("You are 16 or older!");
+    }
+  </script>
+</body>
+</html>
