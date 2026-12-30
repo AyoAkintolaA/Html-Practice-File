@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My First Website</title>
+</head>
+<style>
+div {
+  width:300px;
+  margin:auto;
+}
+</style>
+<body>
+<div>
+  <h2>London</h2>
+  <p>London is the capital city of England.</p>
+</div>
+
+<div>
+  <h2>Oslo</h2>
+  <p>Oslo is the capital city of Norway.</p>
+</div>
+
+<div>
+  <h2>Rome</h2>
+  <p>Rome is the capital city of Italy.</p>
+</div>
+</body>
+</html>
