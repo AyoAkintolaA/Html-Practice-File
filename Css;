@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>CSS Text</title>
+  <style>
+    p {
+      color: blue;
+      text-align: center;
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <p>This is styled text.</p>
+</body>
+</html>
