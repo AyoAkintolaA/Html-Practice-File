@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>CSS Border Radius</title>
+  <style>
+    div {
+      border: 3px solid blue;
+      border-radius: 15px;
+      padding: 20px;
+    }
+  </style>
+</head>
+<body>
+  <div>This box has rounded corners.</div>
+</body>
+</html>
