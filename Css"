@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>CSS Lists</title>
+  <style>
+    ul {
+      color: blue;
+      list-style-type: square;
+    }
+  </style>
+</head>
+<body>
+  <ul>
+    <li>Soccer</li>
+    <li>Basketball</li>
+    <li>Football</li>
+  </ul>
+</body>
+</html>

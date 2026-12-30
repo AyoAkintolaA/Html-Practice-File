@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>CSS Links</title>
+  <style>
+    a {
+      color: blue;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <a href="https://www.google.com">Visit Google</a>
+</body>
+</html>
