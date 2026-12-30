@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>JavaScript If Else</title>
+</head>
+<body>
+  <script>
+    let score = 75;
+
+    if (score >= 70) {
+      document.write("You passed!");
+    } else {
+      document.write("You did not pass.");
+    }
+  </script>
+</body>
+</html>
